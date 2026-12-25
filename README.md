@@ -1,5 +1,7 @@
 # Airline Seat Pricing Simulator
 
+**[Try the live app →](https://seat-pricing-sim.streamlit.app)**
+
 How much revenue does an airline leave on the table by charging one fixed price? This project simulates a single flight, from the first booking day to departure, and compares six pricing policies on the **same** randomly generated shoppers. That ranges from a fixed fare to a provably optimal dynamic programming policy.
 
 ![Share of optimal revenue by policy](figures/share_of_optimal.png)
